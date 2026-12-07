@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "lowtide",
+  "version": "${version}",
+  "name": "LowTide Client",
+  "description": "An original, lightweight Minecraft PvP client for Fabric.",
+  "authors": ["LowTide"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.lowtide.client.LowTideClient"]
+  },
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "minecraft": "~${minecraft_version}",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
